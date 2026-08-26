@@ -1,0 +1,1 @@
+A Pull Request (PR) is a request to merge changes from one branch into another, usually into the main branch. It allows team members to review the code before it is merged. They can suggest changes, discuss improvements, and approve the code. Teams use Pull Requests to improve code quality, reduce bugs, and collaborate effectively.
